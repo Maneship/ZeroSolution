@@ -1,0 +1,12 @@
+﻿#pragma once
+#include "../../hooks/hooks.h"
+
+namespace obs_bypass
+{
+	void prepare_view();
+	void frame_stage_notify(client_frame_stage_t stage);
+	void render_view(i_view_render* view_render, c_view_setup& view, int flags, int to_draw);
+
+	inline i_texture* render_texture = nullptr;
+	inline bool in_streamproof_view = false;
+}
