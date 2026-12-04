@@ -133,6 +133,12 @@ namespace settings
 
     namespace aimbot
     {
+        namespace multipoint
+        {
+            inline bool enable = false;
+            inline float scale = 60.f;
+        }
+
         namespace globals
         {
             inline bool enable = false;
@@ -318,6 +324,15 @@ namespace settings
 
         namespace world
         {
+            namespace bullet_tracers
+            {
+                inline bool enable = false;
+                inline bool other_players = false;
+                inline float duration = 1.5f;
+                inline float width = 1.5f;
+                inline float color[4] = {.47f,.85f,.96f,1.f};
+            }
+
             inline bool fullbright = false;
             inline bool spectator_list = false;
             inline bool keybind_list = false;

@@ -210,11 +210,11 @@ void visuals::render()
 
 	render_manager::draw_list->_ResetForNewFrame();
 	if (!interfaces::engine->is_in_game())
-		return;
+    { bullet_tracers::clear(); return; }
 
 	c_base_entity* local_player = interfaces::entity_list->get_entity(interfaces::engine->get_local_player());
 	if (!local_player)
-		return;
+    { bullet_tracers::clear(); return; }
 
 	ImGuiIO& io = GetIO();
 
@@ -484,6 +484,8 @@ void visuals::render()
 
 		render_manager::circle(center, radius, settings::aimbot::visuals::colors::fov, 100, 1.f);
 	}
+
+    bullet_tracers::render();
 
 	render_manager::draw_list->PopTextureID();
 	render_manager::draw_list->PopClipRect();

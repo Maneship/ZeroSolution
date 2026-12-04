@@ -210,6 +210,7 @@
     <ClCompile Include="features\visuals\chams.cpp" />
     <ClCompile Include="features\visuals\obs_bypass.cpp" />
     <ClCompile Include="features\visuals\visuals.cpp" />
+    <ClCompile Include="features\visuals\bullet_tracers.cpp" />
     <ClCompile Include="hooks\hooks.cpp" />
     <ClCompile Include="dependencies\memory\memory.cpp" />
     <ClCompile Include="sdk\interfaces.cpp" />
@@ -279,6 +280,9 @@
     <ClInclude Include="features\visuals\chams.h" />
     <ClInclude Include="features\visuals\obs_bypass.h" />
     <ClInclude Include="features\visuals\visuals.h" />
+    <ClInclude Include="features\visuals\bullet_tracers.h" />
+    <ClInclude Include="features\visuals\tracer_geometry.h" />
+    <ClInclude Include="features\aimbot\multipoint.h" />
     <ClInclude Include="hooks\handles\client_mode_shared\override_view.h" />
     <ClInclude Include="hooks\handles\engine_client\set_view_angles.h" />
     <ClInclude Include="hooks\handles\hl_client\create_move.h" />

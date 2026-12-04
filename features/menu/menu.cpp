@@ -189,13 +189,7 @@ bool zero_settings_button(const char* id, ImVec2 size) {
     draw->AddRectFilled(pos,{pos.x+size.x,pos.y+size.y},ImGui::GetColorU32(ImGui::IsItemHovered()?ImGuiCol_ButtonHovered:ImGuiCol_Button),6);
     const ImVec2 centre{pos.x+size.x*.5f,pos.y+size.y*.5f};
     const auto ink=ImGui::GetColorU32(ImGuiCol_Text);
-    draw->AddCircle(centre,5,ink,16,1.5f);
-    draw->AddCircle(centre,2,ink,12,1.2f);
-    for(int i=0;i<8;++i) {
-        const float a=float(i)*.785398163f;
-        draw->AddLine({centre.x+5*std::cos(a),centre.y+5*std::sin(a)},
-                      {centre.x+7*std::cos(a),centre.y+7*std::sin(a)},ink,1.8f);
-    }
+    zero_menu::drawIcon(draw,ICON_FA_COG,centre,14.f,ink);
     return pressed;
 }
 
@@ -719,6 +713,12 @@ void menu::render(IDirect3DDevice9* device) {
 
                 ImGui::SliderFloat(xorstr("Backtrack"), &settings::aimbot::accuracy::backtrack, 0.f, 1.f, xorstr("%.3f s"), ImGuiSliderFlags_FixedWidth | ImGuiSliderFlags_AlwaysClamp, checkboxSize[0]);
                 ImGui::SliderFloat(xorstr("Smooth"), &settings::aimbot::accuracy::smooth, 0.f, 20.f, xorstr("%.1f"), ImGuiSliderFlags_FixedWidth | ImGuiSliderFlags_AlwaysClamp, checkboxSize[0]);
+                ImGui::Spacing();
+                ImGui::TextColored(ImVec4(settings::menu::colors::selection[0],settings::menu::colors::selection[1],settings::menu::colors::selection[2],1.f),"MULTIPOINT");
+                zero_toggle("Multipoint", &settings::aimbot::multipoint::enable, ImVec2(row_width-30,checkboxSizeEx));
+                if(ImGui::IsItemHovered()) ImGui::SetTooltip("Check extra points inside the selected hitboxes when their centers are blocked.");
+                if(settings::aimbot::multipoint::enable)
+                    ImGui::SliderFloat("Point scale", &settings::aimbot::multipoint::scale,0.f,95.f,"%.0f%%",ImGuiSliderFlags_AlwaysClamp);
                 ImGui::EndChild();
 
                 ImGui::SameLine((row_width + settings::menu::styles::margin) * 2);
@@ -799,6 +799,18 @@ void menu::render(IDirect3DDevice9* device) {
                 if (settings::visuals::world::model_fov_changer::enable) {
                     ImGui::SliderFloat(xorstr("FOV##1"), &settings::visuals::world::model_fov_changer::value, 50.f, 179.f, "%.2f deg");
                 }
+                ImGui::Spacing();
+                ImGui::TextColored(ImVec4(settings::menu::colors::selection[0],settings::menu::colors::selection[1],settings::menu::colors::selection[2],1.f),"BULLET TRACERS");
+                ImGui::BeginDisabled(!bullet_tracers::available());
+                imgui_checkbox_col("Bullet tracers", &settings::visuals::world::bullet_tracers::enable,settings::visuals::world::bullet_tracers::color,row_width);
+                if(settings::visuals::world::bullet_tracers::enable)
+                {
+                    zero_toggle("Other players", &settings::visuals::world::bullet_tracers::other_players,ImVec2(row_width-30,checkboxSizeEx));
+                    ImGui::SliderFloat("Tracer duration", &settings::visuals::world::bullet_tracers::duration,.1f,5.f,"%.1f s",ImGuiSliderFlags_AlwaysClamp);
+                    ImGui::SliderFloat("Tracer width", &settings::visuals::world::bullet_tracers::width,.5f,5.f,"%.1f px",ImGuiSliderFlags_AlwaysClamp);
+                }
+                ImGui::EndDisabled();
+                if(!bullet_tracers::available()) ImGui::TextUnformatted("Unavailable for this client build");
                 ImGui::EndChild();
 
                 ImGui::SameLine(row_width + settings::menu::styles::margin);

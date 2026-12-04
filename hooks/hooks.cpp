@@ -75,6 +75,8 @@ void hooks::initialize()
     if (!min_hook.create_hook((LPVOID)memory::pattern_scanner(xorstr("engine.dll"), xorstr("48 89 5C 24 20 55 48 8D AC 24 70 F0 FF FF B8 90 10 00 00 E8 ? ? ? ? 48 2B E0 83 3D ? ? ? ? 02 0F B6 DA")), &handles::cl_move, (LPVOID*)&handles::originals::cl_move))
        throw;
 
+    bullet_tracers::initialize();
+
     if (!min_hook.enable_hook())
         throw;
 
@@ -125,6 +127,7 @@ void hooks::shutdown()
     interfaces::game_event_manager->remove_listener((i_game_event_listener2*)globals::damageEvent);
 
     min_hook.remove_all_hooks();
+    bullet_tracers::clear();
 
     SetWindowLongPtrW(interfaces::window, GWLP_WNDPROC, (LONG_PTR)handles::originals::wndproc);
 

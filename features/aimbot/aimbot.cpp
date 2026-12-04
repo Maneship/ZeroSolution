@@ -1,4 +1,5 @@
 ﻿ #include "aimbot.h"
+#include "multipoint.h"
 #include "../../utils/performance.h"
 #include "penetrate_walls.h"
 #include "backtrack/history.h"
@@ -57,28 +58,35 @@ bool aimbot::get_hit_position(c_base_entity* local_player, c_base_entity* entity
 
 	bool found_hitbox = false;
 
-	for (int i = 0; i < hitbox_set->num_hitboxes; i++)
-	{
-		mstudiobbox_t* hitbox = hitbox_set->hitbox(i);
-		if (!hitbox || hitbox->bone < 0 || hitbox->bone >= hdr->num_bones)
-			continue;
+    // Preserve existing center priority. Extra points are tested only if no selected
+    // hitbox center is reachable; the same path handles current and historical matrices.
+    const int passes=settings::aimbot::multipoint::enable?2:1;
+    for(int pass=0;pass<passes;++pass)
+        for(int i=0;i<hitbox_set->num_hitboxes;++i)
+        {
+            auto* hitbox=hitbox_set->hitbox(i);
+            if(!hitbox || hitbox->bone<0 || hitbox->bone>=hdr->num_bones || !check_hitbox_group(hitbox->group))
+                continue;
+            found_hitbox=true;
+            const float mins[]={hitbox->bb_min.x,hitbox->bb_min.y,hitbox->bb_min.z};
+            const float maxs[]={hitbox->bb_max.x,hitbox->bb_max.y,hitbox->bb_max.z};
+            multipoint::point_set points{};
+            const unsigned count=multipoint::build(mins,maxs,matrices[hitbox->bone],pass!=0,
+                settings::aimbot::multipoint::scale,points);
+            const unsigned first=pass==0?0:1;
+            for(unsigned point=first;point<count;++point)
+            {
+                const c_vector candidate(points[point].x,points[point].y,points[point].z);
+                const float fov=utilities::get_fov(view_angles,math::calc_angle(eye_pos,candidate));
+                if(!std::isfinite(fov) || fov>settings::aimbot::globals::fov) continue;
+                if(penetrate_walls::can_hit(local_player,entity,candidate))
+                {
+                    shoot_pos=candidate;
+                    return true;
+                }
+            }
+        }
 
-		if (!check_hitbox_group(hitbox->group))
-			continue;
-
-		c_vector mins, maxs;
-		math::vector_transform(hitbox->bb_min, matrices[hitbox->bone], mins);
-		math::vector_transform(hitbox->bb_max, matrices[hitbox->bone], maxs);
-		shoot_pos = (mins + maxs) * 0.5;
-
-        found_hitbox = true;
-        if (utilities::get_fov(view_angles, math::calc_angle(eye_pos, shoot_pos)) > settings::aimbot::globals::fov)
-            continue;
-		if (penetrate_walls::can_hit(local_player, entity, shoot_pos))
-			return true;
-
-	}
-	
 	if (!found_hitbox)
 	{
 		c_vector pos = entity->get_abs_origin();

@@ -59,6 +59,10 @@ void config_manager::load(std::string name)
         aimbot["accuracy"]["disable_visual_recoil"].get_to(settings::aimbot::accuracy::disable_visual_recoil);
         aimbot["accuracy"]["backtrack"].get_to(settings::aimbot::accuracy::backtrack);
         aimbot["accuracy"]["smooth"].get_to(settings::aimbot::accuracy::smooth);
+        const auto multipoint_settings=aimbot.value("multipoint",nlohmann::json::object());
+        settings::aimbot::multipoint::enable=multipoint_settings.value("enable",false);
+        settings::aimbot::multipoint::scale=std::clamp(multipoint_settings.value("scale",60.f),0.f,95.f);
+
 
         aimbot["visuals"]["fov"].get_to(settings::aimbot::visuals::fov);
         aimbot["visuals"]["snaplines"].get_to(settings::aimbot::visuals::snaplines);
@@ -90,6 +94,14 @@ void config_manager::load(std::string name)
         antihit["visuals"]["colors"]["fake_model"].get_to(settings::antihit::visuals::colors::fake_model);
 
         nlohmann::json& visuals = json["settings"]["visuals"];
+        const auto tracers=visuals.value("bullet_tracers",nlohmann::json::object());
+        settings::visuals::world::bullet_tracers::enable=tracers.value("enable",false);
+        settings::visuals::world::bullet_tracers::other_players=tracers.value("other_players",false);
+        settings::visuals::world::bullet_tracers::duration=std::clamp(tracers.value("duration",1.5f),.1f,5.f);
+        settings::visuals::world::bullet_tracers::width=std::clamp(tracers.value("width",1.5f),.5f,5.f);
+        if(tracers.contains("color")) tracers["color"].get_to(settings::visuals::world::bullet_tracers::color);
+        else { const float fallback[]={.47f,.85f,.96f,1.f}; std::copy(fallback,fallback+4,settings::visuals::world::bullet_tracers::color); }
+
         visuals["esp"]["players"]["enable"].get_to(settings::visuals::esp::players::enable);
         visuals["esp"]["players"]["dormant"].get_to(settings::visuals::esp::players::dormant);
         visuals["esp"]["players"]["box"].get_to(settings::visuals::esp::players::box);
@@ -276,6 +288,9 @@ void config_manager::save(std::string name)
         aimbot["accuracy"]["disable_visual_recoil"] = settings::aimbot::accuracy::disable_visual_recoil;
         aimbot["accuracy"]["backtrack"] = settings::aimbot::accuracy::backtrack;
         aimbot["accuracy"]["smooth"] = settings::aimbot::accuracy::smooth;
+        aimbot["multipoint"]["enable"]=settings::aimbot::multipoint::enable;
+        aimbot["multipoint"]["scale"]=settings::aimbot::multipoint::scale;
+
 
         aimbot["visuals"]["fov"] = settings::aimbot::visuals::fov;
         aimbot["visuals"]["snaplines"] = settings::aimbot::visuals::snaplines;
@@ -307,6 +322,12 @@ void config_manager::save(std::string name)
         antihit["visuals"]["colors"]["fake_model"] = settings::antihit::visuals::colors::fake_model;
 
         nlohmann::json& visuals = json["settings"]["visuals"];
+        visuals["bullet_tracers"]["enable"]=settings::visuals::world::bullet_tracers::enable;
+        visuals["bullet_tracers"]["other_players"]=settings::visuals::world::bullet_tracers::other_players;
+        visuals["bullet_tracers"]["duration"]=settings::visuals::world::bullet_tracers::duration;
+        visuals["bullet_tracers"]["width"]=settings::visuals::world::bullet_tracers::width;
+        visuals["bullet_tracers"]["color"]=settings::visuals::world::bullet_tracers::color;
+
         visuals["esp"]["players"]["enable"] = settings::visuals::esp::players::enable;
         visuals["esp"]["players"]["dormant"] = settings::visuals::esp::players::dormant;
         visuals["esp"]["players"]["box"] = settings::visuals::esp::players::box;

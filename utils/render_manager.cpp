@@ -1,4 +1,5 @@
-﻿#include "../features/menu/zero_fonts.h"
+#include "../dependencies/data/fonts/fa_solid_data.h"
+#include "../features/menu/zero_fonts.h"
 #include "render_manager.h"
 #include "../features/menu/menu.h"
 
@@ -27,13 +28,14 @@ void render_manager::load_fonts() {
 	fontCfg.MergeMode = true;
 	io.Fonts->AddFontFromFileTTF("C:\\Windows\\Fonts\\Tahoma.ttf", 18.0f, &fontCfg, unicode_ranges);
 
-	ImFontConfig fontCfg1;
-	fontCfg1.MergeMode = true;
-	fontCfg1.FontDataOwnedByAtlas = false;
+    ImFontConfig icons;
+    icons.FontDataOwnedByAtlas=false;
+    icons.PixelSnapH=true;
+    icons.OversampleH=icons.OversampleV=2;
+    static const ImWchar icon_ranges[]={0xf000,0xf8ff,0};
+    fonts::font_icon=io.Fonts->AddFontFromMemoryTTF(
+        const_cast<unsigned char*>(zero_menu::fa_solid_data),sizeof(zero_menu::fa_solid_data),18.f,&icons,icon_ranges);
 
-	static const ImWchar icon_ranges[] = { ICON_MIN_FA, ICON_MAX_FA, 0 };
-
-	fonts::font_icon = io.Fonts->AddFontFromMemoryCompressedTTF(font_awesome_data, font_awesome_size, 16.0f, &fontCfg1, icon_ranges);
 }
 
 void render_manager::setup_imgui(IDirect3DDevice9* device)

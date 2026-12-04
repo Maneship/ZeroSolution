@@ -1,2 +1,2 @@
 # ZeroSolution
-Simple internal gmodX64 cheat
+Simple internal gmod cheat

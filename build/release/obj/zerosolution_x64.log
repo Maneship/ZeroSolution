@@ -1,0 +1,698 @@
+﻿  FontIcon.cpp
+  JosefinSansBold.cpp
+  JosefinSansRegular.cpp
+  imgui_freetype.cpp
+  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_stdlib.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  imgui_impl_dx9.cpp
+  imgui_impl_win32.cpp
+  min_hook.cpp
+  TextEditor.cpp
+  dllmain.cpp
+  aimbot.cpp
+  history.cpp
+  lag_compensation.cpp
+  engine_prediction.cpp
+  animfix.cpp
+  antiaim.cpp
+  fakelags.cpp
+  penetrate_walls.cpp
+  predict_spread.cpp
+  lua.cpp
+  menu.cpp
+  freecam.cpp
+  hitmarkers.cpp
+  miscellaneous.cpp
+  movement.cpp
+  chams.cpp
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "dependencies/text_editor/TextEditor.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "dependencies/text_editor/TextEditor.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(223,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(262,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(268,3): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(311,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(577,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(578,2): warning C4552: '>=': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(579,2): warning C4552: '>': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(601,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(608,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(609,2): warning C4552: '>': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(631,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(638,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(868,2): warning C4858: Отбрасывание возвращаемого значения: This member function returns a bool indicating whether the collection is empty and has no other effects. It is not useful to call this member function and discard the return value. Use the 'clear()' member function if you want to erase all elements..
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(1216,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(1323,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(1527,2): warning C4552: '>=': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(1604,2): warning C4552: '>=': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(1760,2): warning C4552: '!': результат выражения не использован
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.cpp(1818,2): warning C4552: '!': результат выражения не использован
+  obs_bypass.cpp
+D:\rb\ZeroSolution\dependencies\imgui\imgui_widgets.cpp(1376,9): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+D:\rb\ZeroSolution\dependencies\imgui\imgui_widgets.cpp(1466,9): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+  visuals.cpp
+  bullet_tracers.cpp
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/antiaim/animfix.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/antiaim/animfix.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/lua/lua.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/lua/lua.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/antiaim/animfix.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/antiaim/antiaim.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/antiaim/animfix.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/antiaim/animfix.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/lua/lua.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/antiaim/antiaim.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "dllmain.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "dllmain.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/lua/lua.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/lua/lua.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "dllmain.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/predict_spread.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/antiaim/antiaim.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/aimbot/predict_spread.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\features\antiaim\animfix.cpp(120,62): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\features\antiaim\animfix.cpp(135,83): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/aimbot/aimbot.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "dllmain.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "dllmain.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/engine_prediction.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/aimbot/engine_prediction.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/antiaim/antiaim.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/antiaim/antiaim.cpp")
+  
+D:\rb\ZeroSolution\features\lua\lua.cpp(31,7): warning C4834: удаление возвращаемого значения функции с атрибутом [[nodiscard]]
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/engine_prediction.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/predict_spread.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/aimbot.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/aimbot.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/engine_prediction.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/engine_prediction.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/backtrack/history.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/aimbot/backtrack/history.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/predict_spread.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/predict_spread.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/backtrack/history.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/antiaim/fakelags.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/backtrack/history.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/backtrack/history.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/antiaim/fakelags.cpp")
+  
+D:\rb\ZeroSolution\features\aimbot\engine_prediction.cpp(29,62): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\features\aimbot\aimbot.cpp(124,28): warning C4244: инициализация: преобразование "int" в "float", возможна потеря данных
+D:\rb\ZeroSolution\features\aimbot\aimbot.cpp(124,28): warning C4244: инициализация: преобразование "int" в "const float", возможна потеря данных
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/antiaim/fakelags.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/antiaim/fakelags.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/antiaim/fakelags.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/penetrate_walls.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\features\aimbot\backtrack\history.cpp(176,37): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\features\aimbot\backtrack\history.cpp(176,37): warning C4244: инициализация: преобразование "double" в "const float", возможна потеря данных
+D:\rb\ZeroSolution\features\aimbot\backtrack\history.cpp(184,55): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/aimbot/penetrate_walls.cpp")
+  
+D:\rb\ZeroSolution\features\aimbot\predict_spread.cpp(32,67): warning C4244: аргумент: преобразование "uint32_t" в "float", возможна потеря данных
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/backtrack/lag_compensation.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/aimbot/backtrack/lag_compensation.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/penetrate_walls.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/menu/menu.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/menu/menu.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/penetrate_walls.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/penetrate_walls.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/aimbot/backtrack/lag_compensation.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/backtrack/lag_compensation.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/aimbot/backtrack/lag_compensation.cpp")
+  
+D:\rb\ZeroSolution\features\aimbot\penetrate_walls.cpp(71,26): warning C4244: аргумент: преобразование "double" в "const float", возможна потеря данных
+D:\rb\ZeroSolution\features\aimbot\penetrate_walls.cpp(71,73): warning C4244: аргумент: преобразование "double" в "const float", возможна потеря данных
+D:\rb\ZeroSolution\features\aimbot\penetrate_walls.cpp(71,104): warning C4244: аргумент: преобразование "double" в "const float", возможна потеря данных
+D:\rb\ZeroSolution\features\aimbot\penetrate_walls.cpp(76,22): warning C4305: аргумент: усечение из "double" в "const float"
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/miscellaneous/freecam.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/menu/menu.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+  hooks.cpp
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/miscellaneous/freecam.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/menu/menu.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/menu/menu.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/miscellaneous/freecam.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/miscellaneous/freecam.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/miscellaneous/freecam.cpp")
+  
+  memory.cpp
+  interfaces.cpp
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/miscellaneous/movement.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/miscellaneous/movement.cpp")
+  
+  math.cpp
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/miscellaneous/hitmarkers.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/miscellaneous/movement.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/miscellaneous/hitmarkers.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/miscellaneous/movement.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/miscellaneous/movement.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/miscellaneous/hitmarkers.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/miscellaneous/hitmarkers.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/miscellaneous/hitmarkers.cpp")
+  
+  quaternion.cpp
+  radian_euler.cpp
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/visuals/obs_bypass.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/visuals/obs_bypass.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/visuals/bullet_tracers.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/visuals/bullet_tracers.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/visuals/obs_bypass.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/visuals/visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/visuals/visuals.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/visuals/bullet_tracers.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/visuals/obs_bypass.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/visuals/obs_bypass.cpp")
+  
+  vector.cpp
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "features/visuals/chams.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+  config_manager.cpp
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "features/visuals/chams.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/visuals/bullet_tracers.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/visuals/bullet_tracers.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/visuals/visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "features/visuals/chams.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+  lua_utilities.cpp
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/miscellaneous/miscellaneous.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/visuals/visuals.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/visuals/visuals.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/visuals/chams.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "features/visuals/chams.cpp")
+  
+D:\rb\ZeroSolution\features\miscellaneous\miscellaneous.cpp(45,96): warning C4244: аргумент: преобразование "int" в "const float", возможна потеря данных
+  hotkey.cpp
+  netvars.cpp
+  render_manager.cpp
+  utilities.cpp
+D:\rb\ZeroSolution\features\visuals\visuals.cpp(483,75): warning C4244: аргумент: преобразование "T" в "float", возможна потеря данных
+D:\rb\ZeroSolution\features\visuals\visuals.cpp(483,75): warning C4244:         with
+D:\rb\ZeroSolution\features\visuals\visuals.cpp(483,75): warning C4244:         [
+D:\rb\ZeroSolution\features\visuals\visuals.cpp(483,75): warning C4244:             T=double
+D:\rb\ZeroSolution\features\visuals\visuals.cpp(483,75): warning C4244:         ]
+D:\rb\ZeroSolution\features\visuals\visuals.cpp(483,16): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "hooks/hooks.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "hooks/hooks.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "hooks/hooks.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "hooks/hooks.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "hooks/hooks.cpp")
+  
+D:\rb\ZeroSolution\utils\texture.hpp(12,3): warning C4267: аргумент: преобразование из "size_t" в "UINT"; возможна потеря данных
+  (компиляция исходного файла "features/menu/menu.cpp")
+  
+D:\rb\ZeroSolution\utils\texture.hpp(7,17): warning C4101: info: неиспользованная локальная переменная
+  (компиляция исходного файла "features/menu/menu.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "utils/hotkey.cpp")
+      D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "utils/utilities.cpp")
+      D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "sdk/interfaces.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\features\menu\menu.cpp(371,143): warning C4244: аргумент: преобразование "float" в "ImDrawFlags", возможна потеря данных
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "sdk/interfaces.cpp")
+  
+D:\rb\ZeroSolution\features\menu\menu.cpp(468,53): warning C4244: аргумент: преобразование "float" в "ImDrawFlags", возможна потеря данных
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "sdk/interfaces.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "sdk/interfaces.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "sdk/interfaces.cpp")
+  
+D:\rb\ZeroSolution\features\menu\menu.cpp(1181,43): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+D:\rb\ZeroSolution\dependencies\memory\memory.h(55,62): warning C4244: аргумент: преобразование "uintptr_t" в "int", возможна потеря данных
+  (компиляция исходного файла "sdk/interfaces.cpp")
+      D:\rb\ZeroSolution\dependencies\memory\memory.h(55,62):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          D:\rb\ZeroSolution\sdk\interfaces.cpp(65,24):
+          выполняется компиляция ссылки на экземпляр шаблон функции "T *memory::get_vmt_from_instruction<i_move_helper>(uintptr_t,size_t)"
+          with
+          [
+              T=i_move_helper
+          ]
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "utils/config_manager.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "utils/config_manager.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "utils/lua_utilities.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "utils/lua_utilities.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "utils/config_manager.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "utils/lua_utilities.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "utils/hotkey.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/lua_utilities.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/lua_utilities.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/config_manager.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/config_manager.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "sdk/netvars.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "sdk/netvars.cpp")
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "utils/utilities.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "utils/hotkey.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "sdk/netvars.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/hotkey.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/hotkey.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "utils/utilities.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(86,10): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(91,10): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(96,10): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(153,10): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(158,10): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(163,10): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(182,12): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "sdk/netvars.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "sdk/netvars.cpp")
+  
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(305,12): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(436,9): warning C4244: return: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(467,9): warning C4244: return: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(488,14): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/utilities.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/utilities.cpp")
+  
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(513,14): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(546,31): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(576,37): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(586,20): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+D:\rb\ZeroSolution\utils\lua_utilities.cpp(796,14): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\utils\utilities.cpp(121,52): warning C4244: return: преобразование "double" в "float", возможна потеря данных
+D:\rb\ZeroSolution\sdk\source-sdk\definitions.h(102,9): warning C4005: RTL_NUMBER_OF_V2: изменение макроопределения
+  (компиляция исходного файла "utils/render_manager.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\um\winnt.h(1387,9):
+      см. предыдущее определение "RTL_NUMBER_OF_V2"
+  
+D:\rb\ZeroSolution\sdk\source-sdk\tier1\checksum_md5.h(33,2): warning C5033: "register" больше не является поддерживаемым классом хранения.
+  (компиляция исходного файла "utils/render_manager.cpp")
+  
+D:\rb\ZeroSolution\utils\config_manager.cpp(234,34): warning C4101: e: неиспользованная локальная переменная
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(11,9): warning C4005: assert: изменение макроопределения
+  (компиляция исходного файла "utils/render_manager.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.28000.0\ucrt\assert.h(29,13):
+      см. предыдущее определение "assert"
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(76,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/render_manager.cpp")
+  
+D:\rb\ZeroSolution\dependencies\text_editor\TextEditor.h(77,4): warning C4552: '>=': результат выражения не использован
+  (компиляция исходного файла "utils/render_manager.cpp")
+  
+  buffer.c
+  hde32.c
+  hde64.c
+  hook.c
+  trampoline.c
+freetype.lib(ftbase.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftbase.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(ftinit.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftinit.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(ftsynth.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftsynth.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(ftsystem.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftsystem.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(autofit.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(autofit.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(truetype.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(truetype.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(type1.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(type1.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(cff.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(cff.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(type1cid.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(type1cid.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(pfr.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(pfr.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(type42.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(type42.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(winfnt.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(winfnt.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(pcf.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(pcf.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(bdf.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(bdf.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(psaux.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(psaux.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(psmodule.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(psmodule.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(pshinter.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(pshinter.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(sfnt.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(sfnt.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(smooth.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(smooth.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(raster.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(raster.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(sdf.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(sdf.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(svg.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(svg.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(ftbitmap.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftbitmap.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(ftmm.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftmm.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(ftgzip.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftgzip.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(ftlzw.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftlzw.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype.lib(ftdebug.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype.lib(ftdebug.obj)" или на "D:\rb\ZeroSolution\build\release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+  zerosolution_x64.vcxproj -> D:\rb\ZeroSolution\build\release\sherygate.dll
