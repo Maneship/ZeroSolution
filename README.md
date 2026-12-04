@@ -4,8 +4,6 @@ Simple internal gmod cheat.
 
 ## Menu preview
 
-Screenshots rendered offline with the project's DirectX 9 menu. Game-dependent controls may appear unavailable in these previews.
-
 ### Aimbot
 
 ![Aimbot menu](docs/images/menu/aimbot.png)
